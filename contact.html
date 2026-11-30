@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ma galerie - contact</title>
+</head>
+
+<body>
+    <header>
+        <h1>Ma galerie - Nous contacter</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="galerie.html">Galerie photo</a></li>
+                <li><a href="histoire.html">A propos</a></li>
+                <li><a href="contact.html">Nous contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="contact">
+        <h2>Nous contacter</h2>
+        <article>
+        <h3> Nos coordonnées</h3>
+        <address>
+            <p>
+                Ma galerie <br>
+                123 rue Edouard <br>
+                45000 Orléans <br>
+                <a href="mailto:nom@exemple.fr">nom@exemple.fr</a>
+            </p>
+        </address>
+        </article>
+        <form action="traitement.php" method="POST">
+            <fieldset>
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="nom" placeholder="Jean">
+            </fieldset>
+            <fieldset>
+                <label for="first-name">Prénom</label>
+                <input type="text" id="first-name" name="prenom" placeholder="Dupont">
+            </fieldset>
+                <fieldset>
+                <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nom@exemple.fr">
+                </fieldset>
+            <fieldset>
+                <label for="tel">Téléphone</label>
+            <input type="tel" id="tel" name="telephone" placeholder="0612345678">
+            </fieldset>
+            <fieldset>
+                <label for="sujet">Sujet</label>
+            <input type="text" name="sujet" id="sujet" placeholder="Objet de votre message">
+            </fieldset>
+            <fieldset class="zone-text">
+                <label for="message">Votre message</label>
+            <textarea name="message" id="message" rows="5" cols="33">
+            </textarea>
+            </fieldset>
+            <button type="submit">Envoyer</button>
+        </form>
+    </main>
+    <footer>
+        <address>
+            <p>
+                Ma galerie <br>
+                123 rue Edouard <br>
+                45000 Orléans <br>
+                <a href="mailto:nom@exemple.fr">nom@exemple.fr</a>
+            </p>
+        </address>
+        <ul>
+            <li>Mentions légale</li>
+            <li>Politique de confidantialité</li>
+        </ul>
+        <small>© 2026 Tous droits réservés</small>
+    </footer>
+</body>
+
+</html>
