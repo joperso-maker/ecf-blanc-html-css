@@ -42,6 +42,9 @@ header {
             }
         }
     }
+    h1 {
+        font-size: 1.5rem;
+    }
 }
 
 main {
@@ -54,6 +57,7 @@ footer {
     display: grid;
     grid-template-columns: repeat(2,1fr);
     gap: 10px;
+    padding: 1rem 1rem;
     address {
         justify-self: start;
         > :nth-child(2) {
@@ -70,7 +74,7 @@ page galerie photo
 *************************/
     #galerie img {
         max-width: 100%;
-        max-height: auto
+        height: auto;
     }
 
     #galerie{
@@ -78,6 +82,7 @@ page galerie photo
         grid-template-columns: repeat(3, 1fr);
         gap: 1rem;
         align-items: center;
+        padding: 10px 20px;
         :nth-child(1) {
             grid-column: 1 / -1;
         }
@@ -121,7 +126,7 @@ page galerie photo
             border-radius: 12px;
             padding: 1rem;
             display: grid;
-            grid-template-columns: repeat (2,minmax(0,1fr));
+            grid-template-columns: repeat(2,minmax(0,1fr));
             gap: 0.5rem;
             padding: 1rem;
             fieldset {
@@ -189,4 +194,36 @@ page galerie photo
         align-items: start;
     }
 
-    
+/***********************
+responsive
+***********************/
+
+@media screen and (max-width: 600px) {
+    header ul {
+        display: flex;
+        flex-direction: column;
+    }
+    main {
+        padding: 0.5rem;
+    }
+    #galerie {
+        display: flex;
+        flex-direction: column;
+    }
+    #histoire {
+        display: flex;
+        flex-direction: column;
+    }
+    #contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        form {
+            display:flex;
+            flex-direction: column;
+        }
+        address {
+            
+        }
+    }
+}
